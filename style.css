@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    --main-text: "Bree Serif";
+    --secondary-text: "Poppins"
+    --main-colour: #14433dFF;
+}
+
+/* header section with navbar and hero*/
+
+header{
+    background-color: #D3E8E3;
+}
+
+header .ship-price-banner{
+    background: #14433dFF;
+    width: 100%;
+    height: 100%;
+    left: 0px;
+    top: 0px;
+    color: #f7f7f7;
+    text-align: center;
+    padding: 15px 0 15px 0;
+    font-size: 30px;
+}
+
+
+
+
+.nav-bar{
+    padding: 20px 0 20px 0;
+    width: 100%;
+    height: 100%;
+    background: #fff7e5FF;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-bar a{
+    text-decoration: none;
+    font-size: 30px;
+    color: #14433dFF;
+
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+li {
+  list-style: none;  
+  padding: 2rem;
+}
+
+
+/*Hero section with text and video*/
+
+.hero-text-video{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100%;
+    width: 100%;
+}
+
+.hero-text{
+    margin: 2rem 0 0 1.5rem;
+    max-width: 100%;
+
+}
+
+.hero-text h1{
+    font-family: "Bree Serif";
+    font-size: 7rem;
+    color: #14433dFF;
+    margin-bottom: 15px;
+    max-width: 80%;
+}
+
+.hero-text p{
+    font-family: "Poppins";
+    font-size: 1.5rem;
+    color: #14433dFF;
+    padding-bottom: 108px;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 8rem;
+    max-width: 100%;
+}
+
+
+.hero-video{
+    width: 100%;
+    height: 100%;
+}
+
+.hero-video video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+.drink-carousel-section{
+    padding-top: 5rem;
+    padding-bottom: 15rem;
+
+}
+
+.drink-carousel-section h2{
+    color: #14433dFF;
+    font-family: var(--main-text);
+    font-size: 80px;
+    font-weight: 300;
+    line-height: 1.2;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 15px;
+}
+
+.drink-carousel-section p{
+    color: #14433dFF;
+    font-family: "Poppins";
+    font-style: normal;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    margin-top: 1rem ;
+
+}
+
+/*
+carousel of drinks under carousel section
+*/
+
+.carousel{
+    margin-top: 66px;
+    margin-bottom: 20px;
+    width: 100%;
+    padding-bottom: 200px;
+    display: flex;
+    overflow-x: auto;
+
+
+}
+
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 8s infinite linear;
+    padding-right: 1em;
+   
+}
+
+.card{
+    height: 5em;
+    padding: 1em;
+    font-size: 3rem;
+    border-radius: .2em;
+    align-content: center;
+}
+
+@keyframes spin{
+    from{ translate: 0;}
+    to{translate: -100%;}
+}
+
+
+
+
+.rewards-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    align-items: center; 
+    background: #fff4e1FF;
+    padding: 8rem 4rem 8rem 4rem; 
+    gap: 8rem; 
+    min-height: 600px; 
+}
+
+.rewards-text {
+    padding: 0; 
+    max-width: 90%; 
+    justify-self: center; 
+}
+
+.rewards-text .cherry {
+    color: #7E0022;
+    font-family: "Poppins";
+    font-size: 1.5rem; 
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+}
+
+.rewards-text h2 {
+    color: #14433dFF;
+    font-family: "Bree Serif";
+    font-size: clamp(3rem, 5vw, 5rem); 
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0.5rem 0 2rem 0; 
+    padding: 0; 
+    max-width: 500px; 
+}
+
+.rewards-text .reward-info {
+    padding: 0; 
+    font-family: "Poppins";
+    font-size: 1.3rem;
+    color: #7E0022;
+    max-width: 400px; 
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+
+
+.rewards-section img {
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+
+}
+
+
+
+.discount-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    align-items: center; 
+    background: #FBDEC1;
+    padding: 4rem;
+    gap: 8rem; 
+    min-height: 600px; 
+    position: relative;
+}
+
+.discount-section-text{
+    padding: 0; 
+    max-width: 90%; 
+    justify-self: center; 
+}
+
+.discount-section-text h2{
+    color: #14433dFF;
+    font-family: "Bree Serif";
+    font-size: clamp(3rem, 5vw, 5rem); 
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0.5rem 0 2rem 0; 
+    padding: 0; 
+    max-width: 500px; 
+}
+
+.discount-section-text p{
+    padding: 0; 
+    font-family: "Poppins";
+    font-size: 1.3rem;
+    color: #14433dFF;
+    max-width: 400px; 
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.discount-section img{
+    max-width: 100%;
+    max-height: 100%;
+    position: absolute;
+    bottom: 0;
+    height: auto;
+    
+}
+
+
+
+.testimony-section{
+    text-align: center;
+    padding-top: 5rem;
+    padding: 5rem 0 15rem 0;
+}
+
